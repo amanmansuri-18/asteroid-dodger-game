@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b16">
+  <title>ASTEROID DODGER // NEON SURVIVAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header><div class="brand">NOVA<span>//</span>ARCADE</div><div class="status">● SYSTEM ONLINE</div></header>
+<section class="intro"><h1>ASTEROID <em>DODGER</em></h1><p>ONE PILOT. ENDLESS SPACE. DON'T GET HIT.</p></section>
+<div class="game-layout">
+<section class="game-panel">
+  <div class="hud">
+    <div>SCORE<strong id="score">000000</strong></div>
+    <div>BEST<strong id="best">000000</strong></div>
+    <div>SHIELD<strong id="shieldText">100%</strong></div>
+  </div>
+  <canvas id="game" width="800" height="500" aria-label="Asteroid Dodger game area"></canvas>
+  <div class="overlay" id="overlay">
+    <div class="overlay-card"><h2 id="overlayTitle">MISSION READY</h2><p id="overlayText">Pilot your ship through the asteroid field. Survive as long as you can and set a new high score.</p><button id="startBtn">▶ INITIALIZE MISSION</button></div>
+  </div>
+  <div class="mobile-controls"><button id="leftBtn" aria-label="Move left">◀</button><button id="rightBtn" aria-label="Move right">▶</button></div>
+  <div class="actions"><button id="pauseBtn" class="secondary" disabled>Ⅱ PAUSE</button><button id="restartBtn" class="secondary">↻ RESTART</button><button id="soundBtn" class="secondary">♪ SOUND ON</button></div>
+</section>
+<aside class="side-panel">
+  <div class="panel-title">MISSION TELEMETRY</div>
+  <div><div class="stat"><span>VELOCITY</span><b id="speed">1.0x</b></div><div class="bar"><span id="speedBar"></span></div></div>
+  <div class="stat"><span>ASTEROIDS</span><b id="rockCount">0</b></div>
+  <div class="stat"><span>TIME ALIVE</span><b id="time">00:00</b></div>
+  <div class="stat"><span>LEVEL</span><b id="level">01</b></div>
+  <div class="instructions"><b style="color:#dffaff">CONTROLS</b><br><span class="key">←</span> <span class="key">→</span> or <span class="key">A</span> <span class="key">D</span> to steer.<br>On mobile, use the direction buttons. Avoid every asteroid. Your shield drains when you collide.</div>
+  <div class="stat"><span>FLIGHT STATUS</span><b id="flightStatus" style="color:#73ffbd">READY</b></div>
+</aside>
+</div>
+<div class="footer"><span>NEURAL FLIGHT SYSTEM v2.6</span><span>AVOID // SURVIVE // DOMINATE</span></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
